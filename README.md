@@ -20,6 +20,8 @@ No hard dependancies, only KSP. Optional:
 Scatterer isnt needed and isnt affected, the plugin just follows whatever camera renders
 the far scene (two camera or unified mode, both work).
 
+NOW ON CKAN!
+
 License: CC BY-NC-SA 4.0, see `LICENSE.txt`.
 
 ## Whats in here
